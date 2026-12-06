@@ -36,7 +36,7 @@ class KidMusicView(
         XyloBar("B", 493.88, Color.parseColor("#8956BA"), 0.70f)
     )
 
-    private val bubbleOverlay: BubbleOverlayView
+    private val bubbleOverlay: BubbleOverlayView = BubbleOverlayView(context, audio)
 
     init {
         setBackgroundColor(SahlUi.color(context, R.color.sahl_surface))
@@ -116,7 +116,6 @@ class KidMusicView(
 
         addView(xyloColumn, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
 
-        bubbleOverlay = BubbleOverlayView(context, audio)
         addView(bubbleOverlay, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
 
         addView(KidChrome.homePill(context, audio, onHome))
