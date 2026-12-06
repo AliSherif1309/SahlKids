@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sahl Emerald & Gold Brand Tokens (Light) -->
+    <color name="sahl_emerald">#0B5D4B</color>
+    <color name="sahl_emerald_dark">#084739</color>
+    <color name="sahl_emerald_container">#DFF0EA</color>
+    <color name="sahl_on_emerald">#FFFFFF</color>
+    <color name="sahl_on_emerald_container">#073B30</color>
+
+    <color name="sahl_gold">#D4AF37</color>
+    <color name="sahl_gold_text">#9E7B16</color>
+    <color name="sahl_gold_soft">#26D4AF37</color>
+
+    <!-- Warm Cream Surfaces -->
+    <color name="sahl_surface">#F7F5EE</color>
+    <color name="sahl_surface_card">#FFFFFF</color>
+    <color name="sahl_surface_elevated">#EFECE2</color>
+    <color name="sahl_surface_variant">#E7E3D7</color>
+    <color name="sahl_outline">#D8D3C4</color>
+    <color name="sahl_divider">#E6E2D6</color>
+
+    <!-- Typography -->
+    <color name="sahl_text_primary">#111C18</color>
+    <color name="sahl_text_secondary">#56635E</color>
+
+    <!-- Semantic & Status Badges -->
+    <color name="sahl_status_ready_bg">#DFF0EA</color>
+    <color name="sahl_status_ready_fg">#0B5D4B</color>
+    <color name="sahl_status_setup_bg">#FEF3C7</color>
+    <color name="sahl_status_setup_fg">#92400E</color>
+    <color name="sahl_status_check_bg">#E7E3D7</color>
+    <color name="sahl_status_check_fg">#475550</color>
+    <color name="sahl_danger">#D93838</color>
+    <color name="sahl_danger_soft">#FDE8E8</color>
+
+    <!-- Sahl Toggles & Suite -->
+    <color name="sahl_union_badge_bg">#0B3B30</color>
+    <color name="sahl_union_badge_icon">#E2C25B</color>
+    <color name="sahl_switch_track_off">#CFCAC0</color>
+    <color name="sahl_switch_thumb_off">#FFFFFF</color>
+
+    <!-- Kid Mode Tile & Sleep Palette -->
+    <color name="kid_tile_photos">#E8F5EE</color>
+    <color name="kid_tile_photos_accent">#0E7A5F</color>
+    <color name="kid_tile_phone">#FFF4D6</color>
+    <color name="kid_tile_phone_accent">#C27803</color>
+    <color name="kid_tile_camera">#E6F0FA</color>
+    <color name="kid_tile_camera_accent">#1D5FA7</color>
+    <color name="kid_tile_switches">#FDECE8</color>
+    <color name="kid_tile_switches_accent">#C84B31</color>
+    <color name="kid_tile_doodle">#F3EBF9</color>
+    <color name="kid_tile_doodle_accent">#7B3FA0</color>
+    <color name="kid_tile_music">#E4F6F6</color>
+    <color name="kid_tile_music_accent">#0E7490</color>
+    <color name="kid_sleep_bg">#091218</color>
+    <color name="kid_sleep_text">#E6EDF2</color>
+</resources>

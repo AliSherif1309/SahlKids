@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#DFF0EA" android:pathData="M48,4a44,44 0,1 1,0 88a44,44 0,1 1,0 -88z" />
+    <!-- Hair -->
+    <path android:fillColor="#2D3A35" android:pathData="M26,42c0,-14 10,-22 22,-22s22,8 22,22c0,4 -2,6 -4,6H30c-2,0 -4,-2 -4,-6z" />
+    <!-- Face -->
+    <path android:fillColor="#F6C89F" android:pathData="M29,45c0,-11 8.5,-19 19,-19s19,8 19,19c0,12 -8.5,21 -19,21s-19,-9 -19,-21z" />
+    <!-- Beard -->
+    <path android:fillColor="#2D3A35" android:pathData="M31,52c2,10 9,16 17,16s15,-6 17,-16c-3,5 -9,7 -17,7s-14,-2 -17,-7z" />
+    <!-- Eyes -->
+    <path android:fillColor="#1B2622" android:pathData="M40,42a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+    <path android:fillColor="#1B2622" android:pathData="M56,42a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+    <!-- Warm smile -->
+    <path android:strokeColor="#FFF8E7" android:strokeWidth="2.8" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M42,56c2,3 10,3 12,0" />
+    <!-- Shirt -->
+    <path android:fillColor="#0B5D4B" android:pathData="M22,84c4,-10 14,-15 26,-15s22,5 26,15z" />
+</vector>

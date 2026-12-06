@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#FDECE8" android:pathData="M48,4a44,44 0,1 1,0 88a44,44 0,1 1,0 -88z" />
+    <!-- Ears -->
+    <path android:fillColor="#F49D52" android:pathData="M24,44L27,20L44,33Z" />
+    <path android:fillColor="#F49D52" android:pathData="M72,44L69,20L52,33Z" />
+    <path android:fillColor="#FAD2B8" android:pathData="M28,40L30,26L40,34Z" />
+    <path android:fillColor="#FAD2B8" android:pathData="M68,40L66,26L56,34Z" />
+    <!-- Head -->
+    <path android:fillColor="#F49D52" android:pathData="M24,52c0,-14 11,-24 24,-24s24,10 24,24c0,14 -11,24 -24,24s-24,-10 -24,-24z" />
+    <!-- Eyes -->
+    <path android:fillColor="#1B2622" android:pathData="M38,46a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <path android:fillColor="#1B2622" android:pathData="M58,46a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <!-- Nose & Mouth -->
+    <path android:fillColor="#E06377" android:pathData="M44,55h8l-4,4z" />
+    <path android:strokeColor="#5A3318" android:strokeWidth="2.4" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M40,62c3,2 6,1 8,-2c2,3 5,4 8,2" />
+    <!-- Whiskers -->
+    <path android:strokeColor="#5A3318" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M18,54h12 M18,60h12 M66,54h12 M66,60h12" />
+</vector>

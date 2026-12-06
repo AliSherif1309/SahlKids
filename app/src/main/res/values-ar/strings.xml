@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سهل للصغار</string>
+    <string name="parent_dashboard_title">سهل للصغار</string>
+    <string name="parent_dashboard_subtitle">مساحة لعب آمنة للصغار · بدون إنترنت تماماً</string>
+
+    <!-- Primary CTA & Lock Banner -->
+    <string name="start_kid_mode">بدء وضع الصغار (مثبّت)</string>
+    <string name="pinning_banner_title">فعّل تثبيت الشاشة</string>
+    <string name="pinning_banner_hint">فعّل «تثبيت الشاشة» + «طلب الرمز/البصمة قبل إلغاء التثبيت»، ثم اضغط رجوع.</string>
+    <string name="enable_pinning">تفعيل التثبيت</string>
+    <string name="open_setting_now">فتح الإعداد الآن</string>
+    <string name="start_soft_locked">بدء بقفل خفيف</string>
+    <string name="pinning_warning_title">تثبيت الشاشة غير مفعّل</string>
+    <string name="pinning_warning_message">بدون تثبيت الشاشة من النظام، يمكن لطفلك الخروج أو فتح الإشعارات. فعّل «تثبيت الشاشة» + «طلب الرمز/البصمة قبل إلغاء التثبيت»، ثم اضغط رجوع.</string>
+
+    <!-- Status Badges (single-line) -->
+    <string name="status_ready">جاهز</string>
+    <string name="status_setup">إعداد</string>
+    <string name="status_check">تحقّق</string>
+    <string name="status_granted">جاهز</string>
+    <string name="status_fix">سماح</string>
+
+    <!-- Sections -->
+    <string name="section_setup">الإعداد وجاهزية القفل</string>
+    <string name="section_photos">الصور الآمنة</string>
+    <string name="section_mini_apps">الألعاب المصغّرة</string>
+    <string name="section_comfort">الصوت والاهتزاز ومؤقت النوم</string>
+    <string name="section_backup">النسخ الاحتياطي وتطبيقات سهل</string>
+
+    <!-- Setup Rows -->
+    <string name="row_screen_pinning">تثبيت الشاشة</string>
+    <string name="row_screen_pinning_ready">قفل النظام جاهز</string>
+    <string name="row_screen_pinning_setup">فعّل «تثبيت الشاشة» + «طلب الرمز/البصمة قبل إلغاء التثبيت»، ثم اضغط رجوع</string>
+    <string name="row_screen_pinning_check">تحقّق من تثبيت الشاشة في إعدادات الأمان</string>
+    <string name="row_camera_perm">إذن الكاميرا</string>
+    <string name="row_camera_perm_ready">جاهزة لكاميرا اللعب (بدون حفظ)</string>
+    <string name="row_camera_perm_needed">اختياري · لمرآة كاميرا اللعب</string>
+    <string name="grant">سماح</string>
+
+    <!-- Safe Photos Manager -->
+    <string name="photos_count_zero">لم تُضف صور بعد</string>
+    <string name="photos_count_one">صورة آمنة واحدة في الألبوم</string>
+    <string name="photos_count_many">%d صور آمنة في الألبوم</string>
+    <string name="photos_subtitle">تُنسخ بخصوصية داخل سهل للصغار · للعرض فقط</string>
+    <string name="add_photos">إضافة صور</string>
+    <string name="manage_photos">إدارة</string>
+    <string name="manage_photos_title">الصور الآمنة</string>
+    <string name="remove_photo">حذف</string>
+    <string name="remove_all_photos">مسح الكل</string>
+    <string name="photos_added_toast">تمت إضافة %d صورة</string>
+    <string name="photos_empty_kid">اطلب من ماما أو بابا إضافة صور العائلة</string>
+
+    <!-- Mini-Apps -->
+    <string name="app_photos">صوري</string>
+    <string name="app_photos_desc">ألبوم عائلي للتقليب فقط</string>
+    <string name="app_phone">هاتف اللعب</string>
+    <string name="app_phone_desc">أزرار موسيقية ومكالمات مرحة</string>
+    <string name="app_camera">كاميرا اللعب</string>
+    <string name="app_camera_desc">مرآة أمامية ولقطة دون حفظ</string>
+    <string name="app_switches">لوحة المفاتيح</string>
+    <string name="app_switches_desc">مفاتيح ومصابيح وأزرار حسّية</string>
+    <string name="app_doodle">الرسم بالإصبع</string>
+    <string name="app_doodle_desc">لوحة رسم دافئة · بدون حفظ</string>
+    <string name="app_music">الإكسيليفون</string>
+    <string name="app_music_desc">نغمات هادئة وفقاعات مرحة</string>
+
+    <!-- Comfort & Sleep Timer -->
+    <string name="pref_sound">الأصوات الهادئة</string>
+    <string name="pref_sound_sub">نغمات ناعمة بمستوى صوت منخفض</string>
+    <string name="pref_haptics">اهتزاز لطيف</string>
+    <string name="pref_haptics_sub">اهتزاز خفيف عند لمس الأزرار</string>
+    <string name="pref_sleep_timer">مؤقت النوم الهادئ</string>
+    <string name="timer_off">إيقاف</string>
+    <string name="timer_min">%d دقيقة</string>
+    <string name="timer_picker_title">مؤقت النوم الهادئ</string>
+
+    <!-- Backup & Sahl Suite -->
+    <string name="export_settings">تصدير الإعدادات</string>
+    <string name="import_settings">استيراد الإعدادات</string>
+    <string name="backup_exported">تم حفظ الإعدادات في sahl-kids-backup.json</string>
+    <string name="backup_imported">تمت استعادة الإعدادات</string>
+    <string name="backup_invalid">تعذّر قراءة ملف النسخة الاحتياطية</string>
+    <string name="sahl_suite_title">تطبيقات سهل المثبّتة</string>
+    <string name="sahl_suite_empty">لا توجد تطبيقات سهل أخرى مثبّتة على هذا الجهاز</string>
+
+    <!-- Kid Mode UI -->
+    <string name="kid_home_title">اللعب</string>
+    <string name="kid_home_button">الرئيسية</string>
+    <string name="kid_exit_hint">اضغط مطولاً ٣ ثوانٍ للوالدين</string>
+    <string name="kid_no_apps">لا توجد ألعاب مفعّلة</string>
+    <string name="parent_auth_title">قفل الوالدين</string>
+    <string name="parent_auth_subtitle">تحقّق للخروج من وضع الصغار</string>
+    <string name="parent_math_title">تحقّق الوالدين</string>
+    <string name="parent_math_prompt">أجب للفتح: %1$d + %2$d = ؟</string>
+    <string name="parent_math_wrong">حاول مجدداً</string>
+    <string name="unlock">فتح</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+
+    <!-- Sleep Screen -->
+    <string name="sleep_title">وقت الراحة</string>
+    <string name="sleep_subtitle">أحلام سعيدة</string>
+
+    <!-- Toy Phone -->
+    <string name="calling_label">جاري الاتصال…</string>
+    <string name="char_baba">بابا</string>
+    <string name="char_mama">ماما</string>
+    <string name="char_cat">قطة</string>
+    <string name="char_car">سيارة</string>
+    <string name="char_duck">بطة</string>
+
+    <!-- Toy Camera -->
+    <string name="camera_locked_title">الكاميرا متوقفة</string>
+    <string name="camera_locked_msg">اطلب من ماما أو بابا تفعيل الكاميرا من لوحة الوالدين</string>
+    <string name="camera_flip_desc">تبديل الكاميرا</string>
+    <string name="camera_shutter_desc">التقاط صورة مرحة</string>
+
+    <!-- Doodle -->
+    <string name="doodle_clear_desc">مسح الرسم</string>
+
+    <!-- Crash screen -->
+    <string name="crash_title">تقرير عطل سهل</string>
+    <string name="crash_copy">نسخ التقرير</string>
+    <string name="crash_copied">تم النسخ</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#E6F0FA" android:pathData="M48,4a44,44 0,1 1,0 88a44,44 0,1 1,0 -88z" />
+    <!-- Car cabin -->
+    <path android:fillColor="#D9483B" android:pathData="M28,48l8,-16h24l8,16z" />
+    <!-- Windows -->
+    <path android:fillColor="#CFE7FF" android:pathData="M34,46l5,-10h18l5,10z" />
+    <!-- Car body -->
+    <path android:fillColor="#E65345" android:pathData="M18,52c0,-4 3,-7 7,-7h46c4,0 7,3 7,7v12c0,3 -2,5 -5,5H23c-3,0 -5,-2 -5,-5V52z" />
+    <!-- Headlights -->
+    <path android:fillColor="#FFE082" android:pathData="M22,54a4,4 0,1 1,0 8a4,4 0,1 1,0 -8z" />
+    <path android:fillColor="#FFE082" android:pathData="M74,54a4,4 0,1 1,0 8a4,4 0,1 1,0 -8z" />
+    <!-- Wheels -->
+    <path android:fillColor="#263238" android:pathData="M30,62a9,9 0,1 1,0 18a9,9 0,1 1,0 -18z" />
+    <path android:fillColor="#263238" android:pathData="M66,62a9,9 0,1 1,0 18a9,9 0,1 1,0 -18z" />
+    <path android:fillColor="#CFD8DC" android:pathData="M30,67a4,4 0,1 1,0 8a4,4 0,1 1,0 -8z" />
+    <path android:fillColor="#CFD8DC" android:pathData="M66,67a4,4 0,1 1,0 8a4,4 0,1 1,0 -8z" />
+</vector>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sahl Kids</string>
+    <string name="parent_dashboard_title">Sahl Kids</string>
+    <string name="parent_dashboard_subtitle">Safe toddler playground · 100% offline</string>
+
+    <!-- Primary CTA & Lock Banner -->
+    <string name="start_kid_mode">Start Kid Mode (Pinned)</string>
+    <string name="pinning_banner_title">Turn on Screen Pinning</string>
+    <string name="pinning_banner_hint">Turn on "Screen pinning" + "Ask for PIN/fingerprint before unpinning", then press Back.</string>
+    <string name="enable_pinning">Enable Pinning</string>
+    <string name="open_setting_now">Open Setting Now</string>
+    <string name="start_soft_locked">Start Soft-Locked</string>
+    <string name="pinning_warning_title">Screen Pinning is Off</string>
+    <string name="pinning_warning_message">Without Android Screen Pinning, your child can swipe Home or open notifications. Turn on "Screen pinning" + "Ask for PIN/fingerprint before unpinning", then press Back.</string>
+
+    <!-- Status Badges (single-line) -->
+    <string name="status_ready">Ready</string>
+    <string name="status_setup">Setup</string>
+    <string name="status_check">Check</string>
+    <string name="status_granted">Ready</string>
+    <string name="status_fix">Grant</string>
+
+    <!-- Sections -->
+    <string name="section_setup">Setup &amp; Lock Readiness</string>
+    <string name="section_photos">Safe Photos</string>
+    <string name="section_mini_apps">Mini-Apps</string>
+    <string name="section_comfort">Sound, Haptics &amp; Sleep Timer</string>
+    <string name="section_backup">Backup &amp; Sahl Suite</string>
+
+    <!-- Setup Rows -->
+    <string name="row_screen_pinning">Screen Pinning</string>
+    <string name="row_screen_pinning_ready">Android OS lock is ready</string>
+    <string name="row_screen_pinning_setup">Turn on "Screen pinning" + "Ask for PIN/fingerprint before unpinning", then press Back</string>
+    <string name="row_screen_pinning_check">Verify Screen Pinning in Security settings</string>
+    <string name="row_camera_perm">Camera Permission</string>
+    <string name="row_camera_perm_ready">Ready for Toy Camera (never saves)</string>
+    <string name="row_camera_perm_needed">Optional · for live Toy Camera mirror</string>
+    <string name="grant">Grant</string>
+
+    <!-- Safe Photos Manager -->
+    <string name="photos_count_zero">No photos added yet</string>
+    <string name="photos_count_one">1 safe photo in album</string>
+    <string name="photos_count_many">%d safe photos in album</string>
+    <string name="photos_subtitle">Copied privately into Sahl Kids · read-only for your child</string>
+    <string name="add_photos">Add Photos</string>
+    <string name="manage_photos">Manage</string>
+    <string name="manage_photos_title">Safe Photos</string>
+    <string name="remove_photo">Remove</string>
+    <string name="remove_all_photos">Clear All</string>
+    <string name="photos_added_toast">Added %d photo(s)</string>
+    <string name="photos_empty_kid">Ask Mom or Dad to add family photos</string>
+
+    <!-- Mini-Apps -->
+    <string name="app_photos">My Photos</string>
+    <string name="app_photos_desc">Swipe-only family album</string>
+    <string name="app_phone">Toy Phone</string>
+    <string name="app_phone_desc">Musical keypad &amp; playful callers</string>
+    <string name="app_camera">Toy Camera</string>
+    <string name="app_camera_desc">Front mirror &amp; memory-only snap</string>
+    <string name="app_switches">Busy Board</string>
+    <string name="app_switches_desc">Switches, lights, sliders &amp; buttons</string>
+    <string name="app_doodle">Finger Doodle</string>
+    <string name="app_doodle_desc">Warm cream canvas · never saved</string>
+    <string name="app_music">Xylophone</string>
+    <string name="app_music_desc">Soft rainbow notes &amp; pop bubbles</string>
+
+    <!-- Comfort & Sleep Timer -->
+    <string name="pref_sound">Gentle Sounds</string>
+    <string name="pref_sound_sub">Soft volume-capped chimes and tones</string>
+    <string name="pref_haptics">Soft Haptics</string>
+    <string name="pref_haptics_sub">Subtle tap vibration on buttons</string>
+    <string name="pref_sleep_timer">Calm Sleep Timer</string>
+    <string name="timer_off">Off</string>
+    <string name="timer_min">%d min</string>
+    <string name="timer_picker_title">Calm Sleep Timer</string>
+
+    <!-- Backup & Sahl Suite -->
+    <string name="export_settings">Export Backup</string>
+    <string name="import_settings">Import Backup</string>
+    <string name="backup_exported">Settings saved to sahl-kids-backup.json</string>
+    <string name="backup_imported">Settings restored</string>
+    <string name="backup_invalid">Could not read backup file</string>
+    <string name="sahl_suite_title">Installed Sahl Apps</string>
+    <string name="sahl_suite_empty">No other Sahl apps installed on this device</string>
+
+    <!-- Kid Mode UI -->
+    <string name="kid_home_title">Play</string>
+    <string name="kid_home_button">Home</string>
+    <string name="kid_exit_hint">Hold 3s for Parent</string>
+    <string name="kid_no_apps">No mini-apps enabled</string>
+    <string name="parent_auth_title">Parent Unlock</string>
+    <string name="parent_auth_subtitle">Verify to leave Kid Mode</string>
+    <string name="parent_math_title">Parent Check</string>
+    <string name="parent_math_prompt">Solve to unlock: %1$d + %2$d = ?</string>
+    <string name="parent_math_wrong">Try again</string>
+    <string name="unlock">Unlock</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+
+    <!-- Sleep Screen -->
+    <string name="sleep_title">Time to Rest</string>
+    <string name="sleep_subtitle">Sweet dreams</string>
+
+    <!-- Toy Phone -->
+    <string name="calling_label">Calling…</string>
+    <string name="char_baba">Baba</string>
+    <string name="char_mama">Mama</string>
+    <string name="char_cat">Kitty</string>
+    <string name="char_car">Car</string>
+    <string name="char_duck">Duck</string>
+
+    <!-- Toy Camera -->
+    <string name="camera_locked_title">Camera is Paused</string>
+    <string name="camera_locked_msg">Ask Mom or Dad to allow Camera in Parent Dashboard</string>
+    <string name="camera_flip_desc">Flip camera</string>
+    <string name="camera_shutter_desc">Take playful photo</string>
+
+    <!-- Doodle -->
+    <string name="doodle_clear_desc">Clear drawing</string>
+
+    <!-- Crash screen -->
+    <string name="crash_title">Sahl crash report</string>
+    <string name="crash_copy">Copy report</string>
+    <string name="crash_copied">Copied</string>
+</resources>

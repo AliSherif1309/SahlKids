@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#FFF1D6" android:pathData="M48,4a44,44 0,1 1,0 88a44,44 0,1 1,0 -88z" />
+    <!-- Scarf / Hair wrap -->
+    <path android:fillColor="#C98A2C" android:pathData="M22,52c0,-18 11,-32 26,-32s26,14 26,32c0,15 -6,28 -14,32H36c-8,-4 -14,-17 -14,-32z" />
+    <!-- Face -->
+    <path android:fillColor="#FAD3B0" android:pathData="M30,48c0,-11 8,-19 18,-19s18,8 18,19c0,11 -8,19 -18,19s-18,-8 -18,-19z" />
+    <!-- Rosy cheeks -->
+    <path android:fillColor="#F29E9E" android:fillAlpha="0.55" android:pathData="M35,51a4,3 0,1 1,0 6a4,3 0,1 1,0 -6z" />
+    <path android:fillColor="#F29E9E" android:fillAlpha="0.55" android:pathData="M61,51a4,3 0,1 1,0 6a4,3 0,1 1,0 -6z" />
+    <!-- Eyes -->
+    <path android:fillColor="#1B2622" android:pathData="M40,44a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+    <path android:fillColor="#1B2622" android:pathData="M56,44a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+    <!-- Smile -->
+    <path android:strokeColor="#A44A3F" android:strokeWidth="2.8" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M42,56c2,3.5 10,3.5 12,0" />
+</vector>
