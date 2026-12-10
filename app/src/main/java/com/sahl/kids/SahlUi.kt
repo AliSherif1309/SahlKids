@@ -763,105 +763,11 @@ object SahlUi {
         return dialog
     }
 
-    private data class SuiteApp(val pkgs: List<String>, val en: String, val ar: String)
-
-    private val suiteApps = listOf(
-        SuiteApp(listOf("com.sahl.phone"), "Phone", "الهاتف"),
-        SuiteApp(listOf("com.sahl.contacts"), "Contacts", "جهات الاتصال"),
-        SuiteApp(listOf("com.sahl.messages"), "Messages", "الرسائل"),
-        SuiteApp(listOf("com.sahl.camera"), "Camera", "الكاميرا"),
-        SuiteApp(listOf("com.sahl.gallery"), "Gallery", "المعرض"),
-        SuiteApp(listOf("com.sahl.files"), "Files", "الملفات"),
-        SuiteApp(listOf("com.sahl.adhan"), "Adhan", "الأذان"),
-        SuiteApp(listOf("com.sahl.qibla", "com.aly.trueqibla"), "Qibla", "القبلة"),
-        SuiteApp(listOf("com.sahl.tools"), "Tools", "الأدوات"),
-        SuiteApp(listOf("com.aly.sahlsync"), "Sync", "المزامنة"),
-        SuiteApp(listOf("com.aly.sahlpdf", "com.sahl.pdf"), "PDF", "PDF"),
-        SuiteApp(listOf("com.sahl.home"), "Theme", "الثيم")
-    )
-
     /**
-     * Offline-only Sahl Suite strip for the Parent Dashboard.
-     * Inspects installed Sahl apps locally via PackageManager and launches them on tap.
+     * Offline-only Dynamic Sahl Union strip for the Parent Dashboard.
+     * Discovers installed Sahl apps locally via PackageManager and launches them on tap.
      * Never performs network calls and is never shown in Kid Mode.
      */
-    fun offlineSahlSuiteStrip(c: Context): View {
-        val pm = c.packageManager
-        val textPrimary = color(c, R.color.sahl_text_primary)
-        val textSecondary = color(c, R.color.sahl_text_secondary)
-        val row = LinearLayout(c).apply {
-            orientation = LinearLayout.HORIZONTAL
-            setPadding(0, dp(c, 8f), 0, dp(c, 4f))
-        }
-
-        var installedCount = 0
-        for (app in suiteApps) {
-            var installedPkg: String? = null
-            var info: android.content.pm.ApplicationInfo? = null
-            for (pkg in app.pkgs) {
-                val ai = try {
-                    pm.getApplicationInfo(pkg, 0)
-                } catch (_: Exception) {
-                    null
-                }
-                if (ai != null) {
-                    installedPkg = pkg
-                    info = ai
-                    break
-                }
-            }
-            if (installedPkg == null || info == null) continue
-            installedCount++
-
-            val targetPkg = installedPkg
-            val item = LinearLayout(c).apply {
-                orientation = LinearLayout.VERTICAL
-                gravity = Gravity.CENTER_HORIZONTAL
-                setPadding(dp(c, 6f), dp(c, 4f), dp(c, 12f), dp(c, 4f))
-                isClickable = true
-                isFocusable = true
-                setOnClickListener {
-                    try {
-                        pm.getLaunchIntentForPackage(targetPkg)?.let { c.startActivity(it) }
-                    } catch (_: Exception) {
-                    }
-                }
-            }
-            item.addView(ImageView(c).apply {
-                setImageDrawable(pm.getApplicationIcon(info))
-                contentDescription = pm.getApplicationLabel(info)
-                layoutParams = LinearLayout.LayoutParams(dp(c, 44f), dp(c, 44f))
-            })
-            val label = pm.getApplicationLabel(info).toString()
-                .removePrefix("Sahl ")
-                .removePrefix("سهل ")
-                .ifBlank { if (isArabic(c)) app.ar else app.en }
-            item.addView(TextView(c).apply {
-                text = label
-                textSize = 11.5f
-                setTextColor(textPrimary)
-                applyFont(this)
-                isSingleLine = true
-                maxLines = 1
-                gravity = Gravity.CENTER
-                setPadding(0, dp(c, 4f), 0, 0)
-            })
-            row.addView(item)
-        }
-
-        if (installedCount == 0) {
-            return TextView(c).apply {
-                text = c.getString(R.string.sahl_suite_empty)
-                textSize = 13f
-                setTextColor(textSecondary)
-                applyFont(this)
-                setPadding(dp(c, 4f), dp(c, 8f), dp(c, 4f), dp(c, 8f))
-            }
-        }
-
-        return HorizontalScrollView(c).apply {
-            isHorizontalScrollBarEnabled = false
-            addView(row)
-        }
-    }
+    fun offlineSahlSuiteStrip(c: Context): View =
+        SahlUnionApps.strip(c, color(c, R.color.sahl_text_primary))
 }

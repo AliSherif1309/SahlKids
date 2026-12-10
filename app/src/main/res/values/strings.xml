@@ -26,7 +26,7 @@
     <string name="section_photos">Safe Photos</string>
     <string name="section_mini_apps">Mini-Apps</string>
     <string name="section_comfort">Sound, Haptics &amp; Sleep Timer</string>
-    <string name="section_backup">Backup &amp; Sahl Suite</string>
+    <string name="section_backup">Backup &amp; Sahl Union</string>
 
     <!-- Setup Rows -->
     <string name="row_screen_pinning">Screen Pinning</string>
@@ -81,8 +81,24 @@
     <string name="backup_exported">Settings saved to sahl-kids-backup.json</string>
     <string name="backup_imported">Settings restored</string>
     <string name="backup_invalid">Could not read backup file</string>
-    <string name="sahl_suite_title">Installed Sahl Apps</string>
+    <string name="sahl_suite_title">Sahl Union</string>
     <string name="sahl_suite_empty">No other Sahl apps installed on this device</string>
+    <string name="union_kids">Kids</string>
+    <string name="union_phone">Phone</string>
+    <string name="union_contacts">Contacts</string>
+    <string name="union_messages">Messages</string>
+    <string name="union_camera">Camera</string>
+    <string name="union_gallery">Gallery</string>
+    <string name="union_adhan">Adhan</string>
+    <string name="union_tasks">Tasks</string>
+    <string name="union_voice">Voice</string>
+    <string name="union_tools">Tools</string>
+    <string name="union_pdf">PDF</string>
+    <string name="union_files">Files</string>
+    <string name="union_home">Theme</string>
+    <string name="union_qibla">Qibla</string>
+    <string name="union_sync">Sync</string>
+    <string name="union_timer">Timer</string>
 
     <!-- Kid Mode UI -->
     <string name="kid_home_title">Play</string>
