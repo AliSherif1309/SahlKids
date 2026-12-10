@@ -6,6 +6,9 @@
     <uses-permission android:name="android.permission.VIBRATE" />
 
     <queries>
+        <intent>
+            <action android:name="com.sahl.action.UNION_APP" />
+        </intent>
         <package android:name="com.sahl.phone" />
         <package android:name="com.sahl.contacts" />
         <package android:name="com.sahl.messages" />
@@ -13,6 +16,8 @@
         <package android:name="com.sahl.gallery" />
         <package android:name="com.sahl.files" />
         <package android:name="com.sahl.adhan" />
+        <package android:name="com.sahl.tasks" />
+        <package android:name="com.sahl.voice" />
         <package android:name="com.sahl.qibla" />
         <package android:name="com.sahl.tools" />
         <package android:name="com.aly.sahlsync" />
@@ -20,6 +25,7 @@
         <package android:name="com.aly.sahlpdf" />
         <package android:name="com.sahl.pdf" />
         <package android:name="com.sahl.home" />
+        <package android:name="com.sahl.timer" />
     </queries>
 
     <application
@@ -40,6 +46,16 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <intent-filter>
+                <action android:name="com.sahl.action.UNION_APP" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.sahl.union.short_label"
+                android:resource="@string/union_kids" />
+            <meta-data
+                android:name="com.sahl.union.order"
+                android:value="120" />
         </activity>
 
         <activity

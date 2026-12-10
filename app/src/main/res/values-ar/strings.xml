@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">سهل للصغار</string>
     <string name="parent_dashboard_title">سهل للصغار</string>
-    <string name="parent_dashboard_subtitle">مساحة لعب آمنة للصغار · بدون إنترنت تماماً</string>
+    <string name="parent_dashboard_subtitle">مساحة لعب آمنة للصغار · بدون إنترنت تمامًا</string>
 
     <!-- Primary CTA & Lock Banner -->
     <string name="start_kid_mode">بدء وضع الصغار (مثبّت)</string>
@@ -25,8 +25,8 @@
     <string name="section_setup">الإعداد وجاهزية القفل</string>
     <string name="section_photos">الصور الآمنة</string>
     <string name="section_mini_apps">الألعاب المصغّرة</string>
-    <string name="section_comfort">الصوت والاهتزاز ومؤقت النوم</string>
-    <string name="section_backup">النسخ الاحتياطي وتطبيقات سهل</string>
+    <string name="section_comfort">الصوت والاهتزاز ومؤقّت النوم</string>
+    <string name="section_backup">النسخ الاحتياطي واتحاد سهل</string>
 
     <!-- Setup Rows -->
     <string name="row_screen_pinning">تثبيت الشاشة</string>
@@ -76,24 +76,40 @@
     <string name="timer_picker_title">مؤقت النوم الهادئ</string>
 
     <!-- Backup & Sahl Suite -->
-    <string name="export_settings">تصدير الإعدادات</string>
-    <string name="import_settings">استيراد الإعدادات</string>
+    <string name="export_settings">تصدير نسخة احتياطية</string>
+    <string name="import_settings">استيراد نسخة احتياطية</string>
     <string name="backup_exported">تم حفظ الإعدادات في sahl-kids-backup.json</string>
     <string name="backup_imported">تمت استعادة الإعدادات</string>
     <string name="backup_invalid">تعذّر قراءة ملف النسخة الاحتياطية</string>
-    <string name="sahl_suite_title">تطبيقات سهل المثبّتة</string>
+    <string name="sahl_suite_title">اتحاد سهل</string>
     <string name="sahl_suite_empty">لا توجد تطبيقات سهل أخرى مثبّتة على هذا الجهاز</string>
+    <string name="union_kids">الأطفال</string>
+    <string name="union_phone">الهاتف</string>
+    <string name="union_contacts">جهات الاتصال</string>
+    <string name="union_messages">الرسائل</string>
+    <string name="union_camera">الكاميرا</string>
+    <string name="union_gallery">المعرض</string>
+    <string name="union_adhan">الأذان</string>
+    <string name="union_tasks">المهام</string>
+    <string name="union_voice">الصوت</string>
+    <string name="union_tools">الأدوات</string>
+    <string name="union_pdf">المستندات</string>
+    <string name="union_files">الملفات</string>
+    <string name="union_home">المظهر</string>
+    <string name="union_qibla">القبلة</string>
+    <string name="union_sync">المزامنة</string>
+    <string name="union_timer">المؤقّت</string>
 
     <!-- Kid Mode UI -->
     <string name="kid_home_title">اللعب</string>
     <string name="kid_home_button">الرئيسية</string>
-    <string name="kid_exit_hint">اضغط مطولاً ٣ ثوانٍ للوالدين</string>
+    <string name="kid_exit_hint">اضغط مطولًا ٣ ثوانٍ للوالدين</string>
     <string name="kid_no_apps">لا توجد ألعاب مفعّلة</string>
     <string name="parent_auth_title">قفل الوالدين</string>
     <string name="parent_auth_subtitle">تحقّق للخروج من وضع الصغار</string>
     <string name="parent_math_title">تحقّق الوالدين</string>
     <string name="parent_math_prompt">أجب للفتح: %1$d + %2$d = ؟</string>
-    <string name="parent_math_wrong">حاول مجدداً</string>
+    <string name="parent_math_wrong">حاول مجددًا</string>
     <string name="unlock">فتح</string>
     <string name="cancel">إلغاء</string>
     <string name="close">إغلاق</string>
@@ -103,7 +119,7 @@
     <string name="sleep_subtitle">أحلام سعيدة</string>
 
     <!-- Toy Phone -->
-    <string name="calling_label">جاري الاتصال…</string>
+    <string name="calling_label">جارٍ الاتصال…</string>
     <string name="char_baba">بابا</string>
     <string name="char_mama">ماما</string>
     <string name="char_cat">قطة</string>
